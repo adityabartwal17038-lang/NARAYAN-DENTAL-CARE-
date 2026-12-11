@@ -59,7 +59,7 @@ const ALL_SERVICES = [
     durationMinutes: 45,
     durationLabel: '45 mins',
     price: 500,
-    imageUrl: '/src/assets/images/dental_tech_scanner_1796722634235.jpg',
+    imageUrl: '/src/assets/images/smile_makeover_radiant_1796996559952.jpg',
     isFeatured: true,
     displayOrder: 1,
     faqs: [
@@ -527,7 +527,7 @@ const ALL_SERVICES = [
     durationMinutes: 75,
     durationLabel: '75 mins design consult · phased timeline',
     price: 18000,
-    imageUrl: '/src/assets/images/smile_portrait_natural_1796722633770.jpg',
+    imageUrl: '/src/assets/images/smile_makeover_new_1796996559133.jpg',
     isFeatured: true,
     displayOrder: 13,
     faqs: [

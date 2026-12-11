@@ -5,6 +5,8 @@ import doctorFemaleLead from '../assets/images/doctor_female_lead_1796722633997.
 import doctorMaleImplant from '../assets/images/doctor_male_implant_1796722636156.jpg';
 import doctorFemaleOrtho from '../assets/images/doctor_female_ortho_1796722634611.jpg';
 import dentalTechScanner from '../assets/images/dental_tech_scanner_1796722634235.jpg';
+import smileMakeoverNew from '../assets/images/smile_makeover_new_1796996559133.jpg';
+import smileMakeoverRadiant from '../assets/images/smile_makeover_radiant_1796996559952.jpg';
 
 const ASSET_MAP: Record<string, string> = {
   '/src/assets/images/hero_dental_lounge_1796722633182.jpg': heroDentalLounge,
@@ -13,6 +15,8 @@ const ASSET_MAP: Record<string, string> = {
   '/src/assets/images/doctor_male_implant_1796722636156.jpg': doctorMaleImplant,
   '/src/assets/images/doctor_female_ortho_1796722634611.jpg': doctorFemaleOrtho,
   '/src/assets/images/dental_tech_scanner_1796722634235.jpg': dentalTechScanner,
+  '/src/assets/images/smile_makeover_new_1796996559133.jpg': smileMakeoverNew,
+  '/src/assets/images/smile_makeover_radiant_1796996559952.jpg': smileMakeoverRadiant,
 };
 
 export function resolveAssetUrl(url: string | undefined | null): string {
