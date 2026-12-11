@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FAF9F6;
+    color: #0F172A;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* ============================================================
+   Cinematic 60-120fps GPU-Composited Motion System
+   Strictly animates transform & opacity to preserve 0 CLS.
+   ============================================================ */
+
+@keyframes cinemaFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 20px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cinemaHeroZoom {
+  0% {
+    transform: translate3d(0, var(--parallax-y, 0px), 0) scale3d(1.07, 1.07, 1);
+  }
+  100% {
+    transform: translate3d(0, var(--parallax-y, 0px), 0) scale3d(1.01, 1.01, 1);
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes gentleBreath {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale3d(0.97, 0.97, 1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale3d(1.03, 1.03, 1);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translate3d(-100%, 0, 0);
+  }
+  100% {
+    transform: translate3d(200%, 0, 0);
+  }
+}
+
+.animate-fade-up {
+  animation: cinemaFadeUp 680ms var(--ease-cinema) both;
+  will-change: transform, opacity;
+}
+
+.animate-hero-zoom {
+  animation: cinemaHeroZoom 14s var(--ease-cinema) forwards;
+  will-change: transform;
+}
+
+.animate-page-enter {
+  animation: pageEnter 460ms var(--ease-cinema) both;
+  will-change: transform, opacity;
+}
+
+.animate-gentle-breath {
+  animation: gentleBreath 3.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-shimmer-sweep {
+  animation: shimmerSweep 2.2s var(--ease-silk) infinite;
+  will-change: transform;
+}
+
+/* Staggered hero choreography */
+.cinema-stagger-1 {
+  animation: cinemaFadeUp 700ms var(--ease-cinema) 60ms both;
+}
+.cinema-stagger-2 {
+  animation: cinemaFadeUp 760ms var(--ease-cinema) 150ms both;
+}
+.cinema-stagger-3 {
+  animation: cinemaFadeUp 760ms var(--ease-cinema) 250ms both;
+}
+.cinema-stagger-4 {
+  animation: cinemaFadeUp 780ms var(--ease-cinema) 350ms both;
+}
+
+/* IntersectionObserver scroll-reveal utilities */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition:
+    opacity 700ms var(--ease-cinema),
+    transform 700ms var(--ease-cinema);
+  will-change: transform, opacity;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Silk GPU hover elevation for cards */
+.cinema-card {
+  transition:
+    transform 360ms var(--ease-cinema),
+    box-shadow 360ms var(--ease-cinema),
+    border-color 360ms var(--ease-cinema);
+  will-change: transform;
+}
+
+.cinema-card:hover {
+  transform: translate3d(0, -4px, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-hero-zoom,
+  .animate-page-enter,
+  .animate-gentle-breath,
+  .animate-shimmer-sweep,
+  .cinema-stagger-1,
+  .cinema-stagger-2,
+  .cinema-stagger-3,
+  .cinema-stagger-4 {
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .cinema-card:hover {
+    transform: none;
+  }
+}

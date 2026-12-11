@@ -1,0 +1,6 @@
+{
+  "name": "Serenity Dental International",
+  "description": "Luxury international dental clinic website with 17 clinical services, real-time anti-double-booking appointment system, patient portal, and secure admin management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
