@@ -85,14 +85,14 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filtered.map((svc, idx) => (
-            <Reveal key={svc.id} delayMs={(idx % 6) * 60} className="flex">
+            <Reveal key={svc.id} delayMs={(idx % 6) * 30} className="flex">
               <article className="group cinema-card bg-white rounded-2xl border border-slate-200/80 overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-lg hover:border-teal-200 w-full">
                 <div>
                   <div className="aspect-[4/3] bg-sky-50 overflow-hidden">
                     <ResilientImage
                       src={svc.imageUrl}
                       alt={svc.name}
-                      className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500 ease-out"
+                      className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-300 ease-out"
                     />
                   </div>
                   <div className="p-6 space-y-2">

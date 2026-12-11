@@ -178,13 +178,13 @@ export const HomePage: React.FC<HomePageProps> = ({
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {displayServices.map((svc, idx) => (
-            <Reveal key={svc.id} delayMs={idx * 70} className="flex">
+            <Reveal key={svc.id} delayMs={idx * 35} className="flex">
               <article className="group cinema-card bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-lg hover:border-teal-200 flex flex-col w-full">
                 <div className="aspect-[4/3] overflow-hidden bg-sky-50">
                   <ResilientImage
                     src={svc.imageUrl}
                     alt={svc.name}
-                    className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500 ease-out"
+                    className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-300 ease-out"
                   />
                 </div>
                 <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
@@ -314,14 +314,14 @@ export const HomePage: React.FC<HomePageProps> = ({
           }
         >
           {doctors.slice(0, 4).map((doc, idx) => (
-            <Reveal key={doc.id} delayMs={idx * 75} className="flex">
+            <Reveal key={doc.id} delayMs={idx * 35} className="flex">
               <div className="group cinema-card bg-white rounded-2xl border border-slate-200/80 overflow-hidden flex flex-col justify-between shadow-xs hover:shadow-lg w-full">
                 <div>
                   <div className="aspect-square overflow-hidden bg-sky-50">
                     <ResilientImage
                       src={doc.photoUrl}
                       alt={doc.name}
-                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300 ease-out"
                     />
                   </div>
                   <div className="p-5 space-y-2">
@@ -509,13 +509,13 @@ export const HomePage: React.FC<HomePageProps> = ({
           {/* Facilities & Equipment Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {facilities.map((fac, idx) => (
-              <Reveal key={fac.id} delayMs={idx * 75} className="flex">
+              <Reveal key={fac.id} delayMs={idx * 35} className="flex">
                 <div className="group cinema-card rounded-2xl border border-slate-200/80 overflow-hidden bg-white hover:shadow-lg w-full">
                   <div className="aspect-[4/3] bg-sky-50 overflow-hidden">
                     <ResilientImage
                       src={fac.imageUrl}
                       alt={fac.title}
-                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                      className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300 ease-out"
                     />
                   </div>
                   <div className="p-5 space-y-1.5">
@@ -541,7 +541,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {testimonials.slice(0, 3).map((t, idx) => (
-            <Reveal key={t.id} delayMs={idx * 75} className="flex">
+            <Reveal key={t.id} delayMs={idx * 35} className="flex">
               <blockquote className="cinema-card bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between space-y-5 hover:shadow-md w-full">
                 <div className="space-y-3">
                   <div className="flex items-center gap-1 text-amber-500" aria-label={`${t.rating} out of 5 stars`}>

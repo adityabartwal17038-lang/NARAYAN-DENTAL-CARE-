@@ -24,13 +24,13 @@ export const DoctorsPage: React.FC<DoctorsPageProps> = ({ doctors, onOpenBooking
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
         {doctors.map((doc, idx) => (
-          <Reveal key={doc.id} delayMs={idx * 75} className="flex">
+          <Reveal key={doc.id} delayMs={idx * 35} className="flex">
             <article className="group cinema-card bg-white rounded-3xl border border-slate-200/80 overflow-hidden grid grid-cols-1 sm:grid-cols-12 items-stretch shadow-xs hover:shadow-lg w-full">
               <div className="sm:col-span-5 bg-sky-50 min-h-[260px] overflow-hidden">
                 <ResilientImage
                   src={doc.photoUrl}
                   alt={doc.name}
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500 ease-out"
+                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300 ease-out"
                 />
               </div>
               <div className="sm:col-span-7 p-6 sm:p-7 flex flex-col justify-between space-y-5">

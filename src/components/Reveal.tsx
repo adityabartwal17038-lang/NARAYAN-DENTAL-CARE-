@@ -36,7 +36,7 @@ export const Reveal: React.FC<RevealProps> = ({
           }
         }
       },
-      { threshold: 0.08, rootMargin: '0px 0px -28px 0px' }
+      { threshold: 0.04, rootMargin: '0px 0px -10px 0px' }
     );
 
     observer.observe(el);

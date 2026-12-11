@@ -117,7 +117,7 @@ export default function App() {
       setVeilLeaving(true);
       const timer = window.setTimeout(() => {
         setShowVeil(false);
-      }, 450);
+      }, 220);
       return () => window.clearTimeout(timer);
     }
   }, [loading, showVeil]);
@@ -235,7 +235,7 @@ export default function App() {
   const loadingVeil = showVeil ? (
     <div
       aria-hidden={!loading}
-      className={`fixed inset-0 z-50 bg-gradient-to-br from-[#FAF9F6] via-[#F2F7FA] to-[#EDF7F6] flex flex-col items-center justify-center px-6 text-center transition-opacity duration-500 ease-out pointer-events-none ${
+      className={`fixed inset-0 z-50 bg-gradient-to-br from-[#FAF9F6] via-[#F2F7FA] to-[#EDF7F6] flex flex-col items-center justify-center px-6 text-center transition-opacity duration-250 ease-out pointer-events-none ${
         veilLeaving ? 'opacity-0' : 'opacity-100'
       }`}
     >

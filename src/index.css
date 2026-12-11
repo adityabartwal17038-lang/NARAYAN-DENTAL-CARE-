@@ -42,11 +42,22 @@
 @keyframes cinemaFadeUp {
   from {
     opacity: 0;
-    transform: translate3d(0, 20px, 0);
+    transform: translate3d(0, 14px, 0);
   }
   to {
     opacity: 1;
     transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes cinemaFadeIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale3d(0.99, 0.99, 1);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
   }
 }
 
@@ -62,7 +73,7 @@
 @keyframes pageEnter {
   from {
     opacity: 0;
-    transform: translate3d(0, 10px, 0);
+    transform: translate3d(0, 8px, 0);
   }
   to {
     opacity: 1;
@@ -72,12 +83,12 @@
 
 @keyframes gentleBreath {
   0%, 100% {
-    opacity: 0.72;
+    opacity: 0.76;
     transform: scale3d(0.97, 0.97, 1);
   }
   50% {
     opacity: 1;
-    transform: scale3d(1.03, 1.03, 1);
+    transform: scale3d(1.04, 1.04, 1);
   }
 }
 
@@ -91,51 +102,56 @@
 }
 
 .animate-fade-up {
-  animation: cinemaFadeUp 680ms var(--ease-cinema) both;
+  animation: cinemaFadeUp 340ms var(--ease-cinema) both;
+  will-change: transform, opacity;
+}
+
+.animate-fade-in {
+  animation: cinemaFadeIn 220ms var(--ease-cinema) both;
   will-change: transform, opacity;
 }
 
 .animate-hero-zoom {
-  animation: cinemaHeroZoom 14s var(--ease-cinema) forwards;
+  animation: cinemaHeroZoom 7.5s var(--ease-cinema) forwards;
   will-change: transform;
 }
 
 .animate-page-enter {
-  animation: pageEnter 460ms var(--ease-cinema) both;
+  animation: pageEnter 220ms var(--ease-cinema) both;
   will-change: transform, opacity;
 }
 
 .animate-gentle-breath {
-  animation: gentleBreath 3.2s ease-in-out infinite;
+  animation: gentleBreath 1.8s ease-in-out infinite;
   will-change: transform, opacity;
 }
 
 .animate-shimmer-sweep {
-  animation: shimmerSweep 2.2s var(--ease-silk) infinite;
+  animation: shimmerSweep 1.1s var(--ease-silk) infinite;
   will-change: transform;
 }
 
 /* Staggered hero choreography */
 .cinema-stagger-1 {
-  animation: cinemaFadeUp 700ms var(--ease-cinema) 60ms both;
+  animation: cinemaFadeUp 360ms var(--ease-cinema) 25ms both;
 }
 .cinema-stagger-2 {
-  animation: cinemaFadeUp 760ms var(--ease-cinema) 150ms both;
+  animation: cinemaFadeUp 390ms var(--ease-cinema) 70ms both;
 }
 .cinema-stagger-3 {
-  animation: cinemaFadeUp 760ms var(--ease-cinema) 250ms both;
+  animation: cinemaFadeUp 400ms var(--ease-cinema) 120ms both;
 }
 .cinema-stagger-4 {
-  animation: cinemaFadeUp 780ms var(--ease-cinema) 350ms both;
+  animation: cinemaFadeUp 420ms var(--ease-cinema) 170ms both;
 }
 
 /* IntersectionObserver scroll-reveal utilities */
 .reveal {
   opacity: 0;
-  transform: translate3d(0, 22px, 0);
+  transform: translate3d(0, 14px, 0);
   transition:
-    opacity 700ms var(--ease-cinema),
-    transform 700ms var(--ease-cinema);
+    opacity 340ms var(--ease-cinema),
+    transform 340ms var(--ease-cinema);
   will-change: transform, opacity;
 }
 
@@ -147,9 +163,9 @@
 /* Silk GPU hover elevation for cards */
 .cinema-card {
   transition:
-    transform 360ms var(--ease-cinema),
-    box-shadow 360ms var(--ease-cinema),
-    border-color 360ms var(--ease-cinema);
+    transform 200ms var(--ease-cinema),
+    box-shadow 200ms var(--ease-cinema),
+    border-color 200ms var(--ease-cinema);
   will-change: transform;
 }
 
@@ -162,6 +178,7 @@
     scroll-behavior: auto;
   }
   .animate-fade-up,
+  .animate-fade-in,
   .animate-hero-zoom,
   .animate-page-enter,
   .animate-gentle-breath,
