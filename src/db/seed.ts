@@ -98,7 +98,7 @@ const ALL_SERVICES = [
     durationMinutes: 45,
     durationLabel: '45 mins',
     price: 1200,
-    imageUrl: '/assets/clinic/operatory_suite.png',
+    imageUrl: '/src/assets/images/teeth_cleaning_care_1796996958833.jpg',
     isFeatured: true,
     displayOrder: 2,
     faqs: [
@@ -137,7 +137,7 @@ const ALL_SERVICES = [
     durationMinutes: 60,
     durationLabel: '60 mins',
     price: 6500,
-    imageUrl: '/src/assets/images/smile_portrait_natural_1796722633770.jpg',
+    imageUrl: '/src/assets/images/teeth_whitening_care_1796996960261.jpg',
     isFeatured: true,
     displayOrder: 3,
     faqs: [
@@ -176,7 +176,7 @@ const ALL_SERVICES = [
     durationMinutes: 75,
     durationLabel: '60–90 mins (1–2 visits)',
     price: 4500,
-    imageUrl: '/assets/clinic/operatory_suite.png',
+    imageUrl: '/src/assets/images/root_canal_care_1796996960135.jpg',
     isFeatured: false,
     displayOrder: 4,
     faqs: [
@@ -215,7 +215,7 @@ const ALL_SERVICES = [
     durationMinutes: 90,
     durationLabel: '90 mins surgical visit + healing phase',
     price: 22000,
-    imageUrl: '/src/assets/images/dental_tech_scanner_1796722634235.jpg',
+    imageUrl: '/src/assets/images/dental_implant_care_1796996959203.jpg',
     isFeatured: true,
     displayOrder: 5,
     faqs: [
@@ -254,7 +254,7 @@ const ALL_SERVICES = [
     durationMinutes: 60,
     durationLabel: '60 mins placement · 12–24 months typical',
     price: 28000,
-    imageUrl: '/src/assets/images/doctor_female_ortho_1796722634611.jpg',
+    imageUrl: '/src/assets/images/clear_aligner_care_1796996960239.jpg',
     isFeatured: false,
     displayOrder: 6,
     faqs: [
@@ -293,7 +293,7 @@ const ALL_SERVICES = [
     durationMinutes: 45,
     durationLabel: '45 mins scan · 6–18 months typical',
     price: 55000,
-    imageUrl: '/src/assets/images/doctor_female_ortho_1796722634611.jpg',
+    imageUrl: '/src/assets/images/clear_aligner_care_1796996960239.jpg',
     isFeatured: true,
     displayOrder: 7,
     faqs: [
@@ -644,7 +644,7 @@ const ALL_SERVICES = [
     durationMinutes: 60,
     durationLabel: '4–5 visits over 3–4 weeks',
     price: 16000,
-    imageUrl: '/src/assets/images/doctor_female_lead_1796722633997.jpg',
+    imageUrl: '/src/assets/images/dental_implant_care_1796996959203.jpg',
     isFeatured: false,
     displayOrder: 16,
     faqs: [
@@ -816,7 +816,7 @@ async function runSeed() {
           specialization: 'Chief Dental Surgeon & Implantologist',
           experienceYears: 14,
           bio: 'Dr. Narayan leads comprehensive dental care, painless root canal therapy, oral surgery, dental implants, and smile rehabilitation at Narayan Dental Care in Srinagar Garhwal. Known for calm chairside communication and gentle surgical recovery.',
-          photoUrl: '/src/assets/images/doctor_male_implant_1796722636156.jpg',
+          photoUrl: '/src/assets/images/dr_narayan_portrait_1796996959107.jpg',
           consultationDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
           consultationTimings: '09:30 – 19:00',
           isActive: true,
@@ -911,7 +911,7 @@ async function runSeed() {
       {
         title: 'Digital Smile Rehabilitation & Minimal-Prep Veneers',
         category: 'Before & After',
-        imageUrl: '/src/assets/images/smile_portrait_natural_1796722633770.jpg',
+        imageUrl: '/src/assets/images/smile_makeover_new_1796996559133.jpg',
         beforeSummary: 'Chipped incisal edges, uneven lateral spacing, and deep intrinsic shade variance.',
         afterSummary: 'Balanced facial midline harmony with 6 hand-layered lithium disilicate veneers.',
         description:
@@ -923,7 +923,7 @@ async function runSeed() {
       {
         title: '3D Clear Aligner Crowding Correction',
         category: 'Before & After',
-        imageUrl: '/src/assets/images/doctor_female_ortho_1796722634611.jpg',
+        imageUrl: '/src/assets/images/clear_aligner_care_1796996960239.jpg',
         beforeSummary: 'Moderate anterior crowding and rotated upper canines causing uneven wear.',
         afterSummary: 'Expanded arch symmetry with balanced canine guidance and custom nighttime retention.',
         description:

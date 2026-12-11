@@ -159,7 +159,7 @@ export const AdminDashboardPage: React.FC<AdminDashboardPageProps> = ({
   const [docSpec, setDocSpec] = useState('');
   const [docExp, setDocExp] = useState('8');
   const [docBio, setDocBio] = useState('');
-  const [docPhoto, setDocPhoto] = useState('/src/assets/images/doctor_female_lead_1796722633997.jpg');
+  const [docPhoto, setDocPhoto] = useState('/src/assets/images/dr_narayan_portrait_1796996959107.jpg');
   const [docDays, setDocDays] = useState<string[]>(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']);
   const [docTimings, setDocTimings] = useState('09:00 – 17:30');
   const [docActive, setDocActive] = useState(true);
@@ -526,7 +526,7 @@ export const AdminDashboardPage: React.FC<AdminDashboardPageProps> = ({
       setDocSpec('');
       setDocExp('8');
       setDocBio('');
-      setDocPhoto('/src/assets/images/doctor_female_lead_1796722633997.jpg');
+      setDocPhoto('/src/assets/images/dr_narayan_portrait_1796996959107.jpg');
       setDocDays(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']);
       setDocTimings('09:00 – 17:30');
       setDocActive(true);
@@ -1515,7 +1515,7 @@ export const AdminDashboardPage: React.FC<AdminDashboardPageProps> = ({
                     {galleryList.map((g) => (
                       <div key={g.id} className="flex items-center justify-between gap-3 border border-slate-100 rounded-xl p-2.5 text-xs">
                         <div className="flex items-center gap-2.5 min-w-0">
-                          <img
+                          <ResilientImage
                             src={g.imageUrl}
                             alt={g.title}
                             className="w-10 h-10 rounded-lg object-cover shrink-0"

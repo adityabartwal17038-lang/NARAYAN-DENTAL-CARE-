@@ -79,7 +79,7 @@ export const STATIC_DOCTORS: Doctor[] = [
     specialization: 'Chief Dental Surgeon & Implantologist',
     experienceYears: 14,
     bio: 'Dr. Narayan leads comprehensive dental care, painless root canal therapy, oral surgery, dental implants, and smile rehabilitation at Narayan Dental Care in Srinagar Garhwal.',
-    photoUrl: '/src/assets/images/doctor_male_implant_1796722636156.jpg',
+    photoUrl: '/src/assets/images/dr_narayan_portrait_1796996959107.jpg',
     consultationDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     consultationTimings: '09:30 – 19:00',
     isActive: true,
@@ -126,14 +126,14 @@ const svc = (
 
 export const STATIC_SERVICES: DentalService[] = [
   svc(1, 'general-dentistry', 'General Dentistry', 'Preventive & Diagnostic', 'Comprehensive oral examinations, digital low-dose diagnostics, and personalized preventive care plans.', 500, 45, '/src/assets/images/smile_makeover_radiant_1796996559952.jpg', true),
-  svc(2, 'teeth-cleaning-polishing', 'Teeth Cleaning & Polishing', 'Preventive & Diagnostic', 'Gentle ultrasonic scaling and enamel polishing to lift plaque, tartar, and everyday surface stains.', 1000, 45, '/src/assets/images/smile_portrait_natural_1796722633770.jpg', true),
-  svc(3, 'teeth-whitening', 'Teeth Whitening', 'Cosmetic & Aesthetic', 'Enamel-safe in-clinic photo-activated brightening calibrated for visibly whiter teeth without sharp sensitivity.', 6000, 60, '/src/assets/images/smile_portrait_natural_1796722633770.jpg', true),
-  svc(4, 'dental-implants', 'Dental Implants', 'Implant & Surgical', 'Biocompatible titanium tooth root replacements planned via 3D CBCT imaging for lifelong stability.', 22000, 90, '/src/assets/images/dental_tech_scanner_1796722634235.jpg', true),
-  svc(5, 'root-canal-treatment', 'Root Canal Treatment', 'Restorative & Endodontic', 'Single-sitting painless rotary endodontic therapy to save natural teeth and relieve severe toothache.', 3500, 60, '/src/assets/images/dental_tech_scanner_1796722634235.jpg', true),
-  svc(6, 'dental-crowns-bridges', 'Dental Crowns & Bridges', 'Restorative & Endodontic', 'Metal-free zirconia and ceramic crowns engineered for natural translucency and bite strength.', 5500, 60, '/src/assets/images/smile_portrait_natural_1796722633770.jpg', false),
-  svc(7, 'braces-clear-aligners', 'Braces & Clear Aligners', 'Orthodontics & Alignment', 'Custom clear aligners and self-ligating ceramic braces designed via 3D digital orthodontics.', 28000, 45, '/src/assets/images/doctor_female_ortho_1796722634611.jpg', true),
-  svc(8, 'wisdom-tooth-extraction', 'Wisdom Tooth Extraction', 'Implant & Surgical', 'Minimally invasive surgical removal of impacted third molars with calm local anesthesia.', 3000, 45, '/src/assets/images/hero_dental_lounge_1796722633182.jpg', false),
-  svc(9, 'pediatric-dentistry', 'Pediatric Dentistry', 'Pediatric & Family', 'Gentle, kid-friendly check-ups, fluoride varnish, and cavity prevention for growing smiles.', 600, 30, '/src/assets/images/smile_portrait_natural_1796722633770.jpg', false),
+  svc(2, 'teeth-cleaning-polishing', 'Teeth Cleaning & Polishing', 'Preventive & Diagnostic', 'Gentle ultrasonic scaling and enamel polishing to lift plaque, tartar, and everyday surface stains.', 1000, 45, '/src/assets/images/teeth_cleaning_care_1796996958833.jpg', true),
+  svc(3, 'teeth-whitening', 'Teeth Whitening', 'Cosmetic & Aesthetic', 'Enamel-safe in-clinic photo-activated brightening calibrated for visibly whiter teeth without sharp sensitivity.', 6000, 60, '/src/assets/images/teeth_whitening_care_1796996960261.jpg', true),
+  svc(4, 'dental-implants', 'Dental Implants', 'Implant & Surgical', 'Biocompatible titanium tooth root replacements planned via 3D CBCT imaging for lifelong stability.', 22000, 90, '/src/assets/images/dental_implant_care_1796996959203.jpg', true),
+  svc(5, 'root-canal-treatment', 'Root Canal Treatment', 'Restorative & Endodontic', 'Single-sitting painless rotary endodontic therapy to save natural teeth and relieve severe toothache.', 3500, 60, '/src/assets/images/root_canal_care_1796996960135.jpg', true),
+  svc(6, 'dental-crowns-bridges', 'Dental Crowns & Bridges', 'Restorative & Endodontic', 'Metal-free zirconia and ceramic crowns engineered for natural translucency and bite strength.', 5500, 60, '/src/assets/images/dental_tech_scanner_1796722634235.jpg', false),
+  svc(7, 'braces-clear-aligners', 'Braces & Clear Aligners', 'Orthodontics & Alignment', 'Custom clear aligners and self-ligating ceramic braces designed via 3D digital orthodontics.', 28000, 45, '/src/assets/images/clear_aligner_care_1796996960239.jpg', true),
+  svc(8, 'wisdom-tooth-extraction', 'Wisdom Tooth Extraction', 'Implant & Surgical', 'Minimally invasive surgical removal of impacted third molars with calm local anesthesia.', 3000, 45, '/assets/clinic/operatory_suite.png', false),
+  svc(9, 'pediatric-dentistry', 'Pediatric Dentistry', 'Pediatric & Family', 'Gentle, kid-friendly check-ups, fluoride varnish, and cavity prevention for growing smiles.', 600, 30, '/src/assets/images/hero_dental_lounge_1796722633182.jpg', false),
   svc(10, 'cosmetic-smile-makeover', 'Cosmetic Smile Makeover', 'Cosmetic & Aesthetic', 'Bespoke porcelain veneers, composite bonding, and digital smile design tailored to your facial symmetry.', 12000, 75, '/src/assets/images/smile_makeover_new_1796996559133.jpg', false),
 ];
 

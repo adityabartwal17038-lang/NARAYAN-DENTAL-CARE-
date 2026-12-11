@@ -1326,7 +1326,7 @@ const doctorSchema = z.object({
     .string()
     .trim()
     .refine(isSafeImageUrl, 'Invalid image URL')
-    .default('/src/assets/images/doctor_female_lead_1796722633997.jpg'),
+    .default('/src/assets/images/dr_narayan_portrait_1796996959107.jpg'),
   consultationDays: z.array(z.string()).min(1),
   consultationTimings: z.string().trim().min(3).max(100),
   isActive: z.boolean().optional().default(true),

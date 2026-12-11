@@ -1,22 +1,32 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import heroDentalLounge from '../assets/images/hero_dental_lounge_1796722633182.jpg';
 import smilePortraitNatural from '../assets/images/smile_portrait_natural_1796722633770.jpg';
-import doctorFemaleLead from '../assets/images/doctor_female_lead_1796722633997.jpg';
-import doctorMaleImplant from '../assets/images/doctor_male_implant_1796722636156.jpg';
-import doctorFemaleOrtho from '../assets/images/doctor_female_ortho_1796722634611.jpg';
 import dentalTechScanner from '../assets/images/dental_tech_scanner_1796722634235.jpg';
 import smileMakeoverNew from '../assets/images/smile_makeover_new_1796996559133.jpg';
 import smileMakeoverRadiant from '../assets/images/smile_makeover_radiant_1796996559952.jpg';
+import drNarayanPortrait from '../assets/images/dr_narayan_portrait_1796996959107.jpg';
+import dentalImplantCare from '../assets/images/dental_implant_care_1796996959203.jpg';
+import rootCanalCare from '../assets/images/root_canal_care_1796996960135.jpg';
+import teethCleaningCare from '../assets/images/teeth_cleaning_care_1796996958833.jpg';
+import clearAlignerCare from '../assets/images/clear_aligner_care_1796996960239.jpg';
+import teethWhiteningCare from '../assets/images/teeth_whitening_care_1796996960261.jpg';
 
 const ASSET_MAP: Record<string, string> = {
   '/src/assets/images/hero_dental_lounge_1796722633182.jpg': heroDentalLounge,
   '/src/assets/images/smile_portrait_natural_1796722633770.jpg': smilePortraitNatural,
-  '/src/assets/images/doctor_female_lead_1796722633997.jpg': doctorFemaleLead,
-  '/src/assets/images/doctor_male_implant_1796722636156.jpg': doctorMaleImplant,
-  '/src/assets/images/doctor_female_ortho_1796722634611.jpg': doctorFemaleOrtho,
   '/src/assets/images/dental_tech_scanner_1796722634235.jpg': dentalTechScanner,
   '/src/assets/images/smile_makeover_new_1796996559133.jpg': smileMakeoverNew,
   '/src/assets/images/smile_makeover_radiant_1796996559952.jpg': smileMakeoverRadiant,
+  '/src/assets/images/dr_narayan_portrait_1796996959107.jpg': drNarayanPortrait,
+  '/src/assets/images/dental_implant_care_1796996959203.jpg': dentalImplantCare,
+  '/src/assets/images/root_canal_care_1796996960135.jpg': rootCanalCare,
+  '/src/assets/images/teeth_cleaning_care_1796996958833.jpg': teethCleaningCare,
+  '/src/assets/images/clear_aligner_care_1796996960239.jpg': clearAlignerCare,
+  '/src/assets/images/teeth_whitening_care_1796996960261.jpg': teethWhiteningCare,
+  // Legacy fallback mappings for any cached records
+  '/src/assets/images/doctor_male_implant_1796722636156.jpg': drNarayanPortrait,
+  '/src/assets/images/doctor_female_ortho_1796722634611.jpg': clearAlignerCare,
+  '/src/assets/images/doctor_female_lead_1796722633997.jpg': dentalImplantCare,
 };
 
 export function resolveAssetUrl(url: string | undefined | null): string {
@@ -28,9 +38,9 @@ export function resolveAssetUrl(url: string | undefined | null): string {
 export const CLINIC_IMAGES = {
   heroLounge: heroDentalLounge,
   smilePortrait: smilePortraitNatural,
-  doctorLead: doctorFemaleLead,
-  doctorImplant: doctorMaleImplant,
-  doctorOrtho: doctorFemaleOrtho,
+  doctorLead: drNarayanPortrait,
+  doctorImplant: drNarayanPortrait,
+  doctorOrtho: clearAlignerCare,
   techScanner: dentalTechScanner,
   operatorySuite: '/assets/clinic/operatory_suite.png',
 };
@@ -50,6 +60,10 @@ export const ResilientImage: React.FC<ResilientImageProps> = ({
 }) => {
   const [failed, setFailed] = useState(false);
   const resolved = resolveAssetUrl(src);
+
+  useEffect(() => {
+    setFailed(false);
+  }, [resolved]);
 
   if (failed || !resolved) {
     return React.createElement(
